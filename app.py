@@ -8,8 +8,8 @@ import seaborn as sns
 st.set_page_config(page_title="Telco Customer Insights Dashboard", layout="wide")
 
 # 1. APPLICATION TITLE & SUBTITLE
-st.title("📱 CellPhoneSurvey - Advanced Customer Spending Analytics")
-st.markdown("### Post Module Assessment | Faculty of Artificial Intelligence")
+st.title("Telco Customer Insights Dashboard - Advanced Customer Spending Analytics")
+st.markdown("### Developed by Shasither Sandran")
 st.markdown("---")
 
 # 2. OPTIMIZED DATA LOADING FUNCTION
@@ -66,7 +66,7 @@ col_m3.metric("Average Monthly Bill ($)", f"${filtered_df['Monthly plan price'].
 st.markdown("---")
 
 # 4. REQUIRED VISUALIZATION TILES BLOCK (Minimum 3 Layout Screens)
-st.subheader("📈 Exploratory Data & Relationship Visualizations")
+st.subheader("📈 Exploratory Data Visualizations")
 viz_col1, viz_col2 = st.columns(2)
 
 with viz_col1:
@@ -117,7 +117,7 @@ with viz_col3:
 
 with viz_col4:
     # Informational Summary Card block
-    st.markdown("**Dataset Summary Notes**")
+    st.markdown("**Summary about Dataset**")
     st.info(
         f"The active analytical viewport currently isolates **{len(filtered_df)} customer rows** out of the 49 available records. "
         "Adjust filters on the left sidebar pane to dynamically reconstruct these plotting panels in real-time."
