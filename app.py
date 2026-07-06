@@ -155,7 +155,7 @@ st.metric(
 # QUESTION 5: LIVE SYSTEM MONITORING & DRIFT ANALYSIS PANEL
 # ==============================================================================
 st.markdown("---")
-st.header("🛡️ DevOps Production Monitoring & Data Drift Panel")
+st.header("Monitoring Metrics & Data Drift Panel")
 st.markdown("This section tracks live data quality integrity metrics and statistical data drift indicators.")
 
 # 5(a) Implement at least TWO monitoring metrics
@@ -166,7 +166,7 @@ with col_mon1:
     # Metric 1: Data Completeness Ratio
     total_cells = df_clean.size
     missing_cells = df_clean.isnull().sum().sum()
-    completeness_ratio = ((total_cells - missing_cells) / total_cells) * 100
+    completeness_ratio = ((total_cells - missing_cells) / total_cells)
     
     st.metric(
         label="Data Completeness Integrity Ratio", 
